@@ -1,0 +1,7 @@
+export { authRouter } from "./auth/auth.controller"
+export { userRouter } from "./user/user.controller"
+export { postRouter } from "./post/post.controller"
+export { singleCommentRouter as commentRouter } from "./comment/comment.controller"
+export { notificationRouter } from "./notification/notification.controller"
+export { friendRouter } from "./friend/friend.controller"
+export { assetRouter } from "./asset/asset.controller"
